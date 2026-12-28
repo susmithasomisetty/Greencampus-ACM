@@ -91,7 +91,10 @@ $("authForm").addEventListener("submit", event => {
   };
 
   sessionStorage.setItem("gc_user", JSON.stringify(currentUser));
-  showApp();
+
+alert("Login successful! Welcome, " + currentUser.name);
+
+showApp();
 });
 
 function logout() {
