@@ -308,3 +308,24 @@ header {
     justify-content: flex-start;
   }
 }
+body.login-screen {
+  background:
+    linear-gradient(
+      rgba(10, 35, 25, 0.35),
+      rgba(10, 35, 25, 0.35)
+    ),
+    url("campus.jpg");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.auth-box {
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(8px);
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+  padding: 30px;
+}
