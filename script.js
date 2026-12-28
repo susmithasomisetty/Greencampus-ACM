@@ -33,11 +33,13 @@ document.addEventListener("click", event => {
 function showAuth() {
   $("authSection").classList.remove("hidden");
   $("appSection").classList.add("hidden");
+  document.body.classList.add("login-screen");
 }
 
 function showApp() {
   $("authSection").classList.add("hidden");
   $("appSection").classList.remove("hidden");
+  document.body.classList.remove("login-screen");
   $("welcomeUser").textContent =
     `Welcome, ${currentUser.name} (${currentUser.role})`;
   showPage("dashboard");
