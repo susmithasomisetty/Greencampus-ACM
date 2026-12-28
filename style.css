@@ -333,7 +333,7 @@ body.login-screen {
     background-image:
         linear-gradient(rgba(0, 0, 0, 0.25),
                         rgba(0, 0, 0, 0.25)),
-        url("campus.jpg");
+        url("./adminblock.jpg");
 
     background-size: cover;
     background-position: center;
