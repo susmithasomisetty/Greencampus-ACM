@@ -212,14 +212,21 @@ function renderIssues() {
 }
 
 function updateStatus(id) {
-  if (currentUser.role !== "admin") return;
+  if (!currentUser || currentUser.role !== "admin") return;
+
   const issue = issues.find(item => item.id === id);
+
   if (!issue) return;
 
-  issue.status = $("status-" + id).value;
+  const newStatus = $("status-" + id).value;
+
+  issue.status = newStatus;
+
   saveData();
   renderIssues();
   renderDashboard();
+
+  alert("Issue status updated to: " + newStatus);
 }
 
 ["searchInput", "filterCategory", "filterStatus"].forEach(id => {
