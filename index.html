@@ -9,11 +9,28 @@
 </head>
 <body>
 
-  <header>
-    <h2>🌱 Green Campus</h2>
-    <p>Smart Campus Sustainability Management</p>
-  </header>
+<header>
+  <div class="header-content">
 
+    <div class="brand">
+      <h2>🌱 Green Campus</h2>
+      <p>Smart Campus Sustainability Management</p>
+    </div>
+
+    <div class="header-right">
+      <span id="welcomeUser"></span>
+
+      <div class="tabs">
+        <button onclick="showPage('dashboard')">Dashboard</button>
+        <button onclick="showPage('report')">Report Issue</button>
+        <button onclick="showPage('issues')">View Issues</button>
+        <button onclick="showPage('suggestions')">Green Tips</button>
+        <button onclick="logout()" class="logout">Logout</button>
+      </div>
+    </div>
+
+  </div>
+</header>
   <main>
     <section id="authSection" class="auth-box">
       <h2 id="authTitle">Welcome Back</h2>
